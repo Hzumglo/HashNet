@@ -1,0 +1,4 @@
+numpy                        1.21.6
+Pillow                       8.4.0
+torch                        1.8.1
+torchvision                  0.9.1
